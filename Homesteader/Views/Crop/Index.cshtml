@@ -1,0 +1,20 @@
+﻿@model IEnumerable<Homesteader.Models.Crop>
+
+<h2>Crop List</h2>
+<a href="/Crop/Create">Add Crop</a>
+
+<table border="1">
+    <tr>
+        <th>Crop Name</th>
+        <th>Season</th>
+        <th>Soil Type</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.CropName</td>
+            <td>@item.Season</td>
+            <td>@item.SoilType</td>
+        </tr>
+    }
+</table>
