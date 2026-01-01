@@ -11,6 +11,7 @@ namespace Homesteader.Data
         }
 
         public DbSet<Crop> Crops { get; set; }
-    
-}
+        public DbSet<Fertilizer> Fertilizers { get; set; }
+
+    }
 }

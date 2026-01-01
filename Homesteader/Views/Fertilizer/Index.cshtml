@@ -1,0 +1,33 @@
+﻿@model IEnumerable<Homesteader.Models.Fertilizer>
+
+@{
+    ViewData["Title"] = "Fertilizers";
+}
+
+<h2>Fertilizer List</h2>
+
+<p>
+    <a class="btn btn-success" href="/Fertilizer/Create">Add New Fertilizer</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Usage</th>
+            <th>Suitable Crops</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.FertilizerName</td>
+                <td>@item.Type</td>
+                <td>@item.Usage</td>
+                <td>@item.SuitableCrops</td>
+            </tr>
+        }
+    </tbody>
+</table>
